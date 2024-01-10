@@ -1,1 +1,3 @@
 Documentation here: http://mlg-fortress.github.io/ExtraHardMode/
+
+It seems Chromium/Edge/whatever is now automatically forcing https, even for http links. The github pages site apparently doesn't work with https. Not sure why this is the case...
